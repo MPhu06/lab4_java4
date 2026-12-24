@@ -1,0 +1,16 @@
+poly\entity\Share.class
+poly\utils\XJPA.class
+poly\dao\VideoDAOImpl.class
+poly\dao\ShareDAO.class
+poly\servlet\LoginServlet.class
+poly\dao\FavoriteDAO.class
+poly\dao\ShareDAOImpl.class
+poly\entity\Video.class
+poly\servlet\ShareReportServlet.class
+poly\entity\User.class
+poly\entity\Favorite.class
+poly\dao\UserDAO.class
+poly\dao\FavoriteDAOImpl.class
+poly\servlet\VideoSearchServlet.class
+poly\dao\UserDAOImpl.class
+poly\dao\VideoDAO.class
